@@ -152,7 +152,7 @@ export const portfolioData = {
       role: 'Founder & CEO',
       description:
         'Student guidance, career awareness and structured mentorship platform connecting learners, parents and educational institutions across academic and career pathways.',
-      image: '',
+      image: '/assets/zephora_mentor_logo.jpg',
       tags: ['Education', 'Mentorship', 'Strategy'],
       liveUrl: '',
       category: 'EdTech & Mentorship',
@@ -230,7 +230,7 @@ export const portfolioData = {
       category: 'Community Service',
       description:
         'Recognised contribution as NSS IT Coordinator leading digital outreach, programme coordination and student-led community campaigns.',
-      image: '',
+      image: '/assets/nss_certificate.jpeg',
     },
     {
       title: 'Project Healing Hearts — Outreach Team Leadership',
@@ -239,16 +239,16 @@ export const portfolioData = {
       category: 'Mental Health & Outreach',
       description:
         'Volunteer team leadership for Project Healing Hearts seminars conducted across colleges and NSS units in Kollam and Thiruvananthapuram districts.',
-      image: '',
+      image: '/assets/koodu_foundation_certificate.png',
     },
     {
-      title: 'Balajanasakhyam Union Leadership',
-      issuer: 'Akhila Kerala Balajanasakhyam, Chathannoor Union',
-      year: '2023 - 2025',
-      category: 'Youth Governance',
+      title: 'Student Police Cadet Training Programme',
+      issuer: 'Kerala Police, SPC Project - Kollam Rural District',
+      year: '2020 - 2022',
+      category: 'Leadership & Training',
       description:
-        'Union Vice President stewardship supporting student participation, regional youth programmes and union-level administration.',
-      image: '',
+        'Completed a 2-year Student Police Cadet programme with A+ grade under Unit KR-345, TVTMHS Veliyam. Certificate issued at Kottarakkara on 12-04-2023.',
+      image: '/assets/spc_certificate.jpg',
     },
     {
       title: 'Youth Empowerment & Awareness Facilitation',
@@ -257,7 +257,7 @@ export const portfolioData = {
       category: 'Speaking & Mentorship',
       description:
         'Facilitation of Sathyameva Jayate, Samadarshan, Cybersecurity Awareness and Career Guidance sessions for students across Kerala.',
-      image: '',
+      image: '/assets/zephora_certificate.jpeg',
     },
   ],
 
