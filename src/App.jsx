@@ -3,7 +3,6 @@ import { AnimatePresence, MotionConfig } from 'motion/react';
 import { LoadingScreen } from './components/LoadingScreen';
 import { Navbar } from './components/Navbar';
 import { portfolioData } from './data/portfolio';
-import { useTheme } from './hooks/useTheme';
 import { AboutSection } from './sections/AboutSection';
 import { CertificatesSection } from './sections/CertificatesSection';
 import { ContactSection } from './sections/ContactSection';
@@ -17,7 +16,6 @@ import { SpeakingSection } from './sections/SpeakingSection';
 import { VenturesSection } from './sections/VenturesSection';
 
 export default function App() {
-  const { theme, toggleTheme } = useTheme();
   const [isLoading, setIsLoading] = useState(true);
 
   const handleLoadingComplete = useCallback(() => {
@@ -79,8 +77,6 @@ export default function App() {
         <div className="relative z-10" aria-hidden={isLoading}>
           <Navbar
             name={profile.shortName}
-            theme={theme}
-            onToggleTheme={toggleTheme}
           />
 
           <main id="main-content">

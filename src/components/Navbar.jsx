@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Menu, Moon, Sun, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { useScrolled } from '../hooks/useScrollPosition';
 
 const NAV_LINKS = [
@@ -10,7 +10,7 @@ const NAV_LINKS = [
   { label: 'Certificates', href: '#certificates' },
 ];
 
-export function Navbar({ name, theme, onToggleTheme }) {
+export function Navbar({ name }) {
   const scrolled = useScrolled(20);
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -64,19 +64,6 @@ export function Navbar({ name, theme, onToggleTheme }) {
         </nav>
 
         <div className="flex items-center gap-2.5 shrink-0">
-          <button
-            type="button"
-            onClick={onToggleTheme}
-            aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300 hover:border-zinc-400 dark:hover:border-zinc-600 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-900 dark:focus-visible:outline-zinc-100"
-          >
-            {theme === 'dark' ? (
-              <Sun className="h-4 w-4" aria-hidden="true" />
-            ) : (
-              <Moon className="h-4 w-4" aria-hidden="true" />
-            )}
-          </button>
-
           <a
             href="#contact"
             className="hidden sm:inline-flex items-center justify-center rounded-xl bg-zinc-950 dark:bg-zinc-100 px-5 py-2.5 text-xs sm:text-sm font-medium text-white dark:text-zinc-950 shadow-[inset_0_1px_0_rgba(255,255,255,0.2)] shadow-sm shadow-zinc-950/15 hover:bg-zinc-800 dark:hover:bg-zinc-200 transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-900 dark:focus-visible:outline-zinc-100"

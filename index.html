@@ -137,15 +137,11 @@
     <script>
       (function () {
         try {
-          var saved = localStorage.getItem('theme');
-          if (saved === 'dark') {
-            document.documentElement.classList.add('dark');
-          } else {
-            document.documentElement.classList.remove('dark');
-          }
+          localStorage.removeItem('theme');
         } catch (e) {
-          document.documentElement.classList.remove('dark');
+          /* ignore storage errors */
         }
+        document.documentElement.classList.remove('dark');
       })();
     </script>
   </head>
