@@ -1,6 +1,6 @@
 export const portfolioData = {
   seo: {
-    siteUrl: '[YOUR_DOMAIN]',
+    siteUrl: 'pranavksunil.in',
     title: 'Pranav K Sunil | Founder & CEO, Zephora Mentor | Kollam, Kerala',
     description:
       'Pranav K Sunil, Founder & CEO of Zephora Mentor in Kollam, Kerala. Entrepreneur, marketing and leadership professional supporting students with career guidance and mentorship.',
@@ -31,7 +31,7 @@ export const portfolioData = {
     tagline:
       'Pranav K Sunil, Founder & CEO of Zephora Mentor, building initiatives in entrepreneurship, education, leadership and youth empowerment.',
     bio: 'Pranav K Sunil is an entrepreneur and marketing professional in Kollam, Kerala, with a strong focus on business development, youth empowerment, education and social awareness. As Founder & CEO of Zephora Mentor, he supports career guidance and student mentorship in Kerala while leading teams in sales, marketing and strategic planning.',
-    photo: '/pranav-k-sunil-profile.webp',
+    photo: '/assets/aistudio/pranav_k_sunil.webp',
     photoFallback: '/pranav-k-sunil-profile.jpg',
     photoAlt: 'Pranav K Sunil, Founder & CEO, Zephora Mentor — speaking at a student awareness session',
     stats: [
