@@ -1,41 +1,55 @@
-// All editable portfolio content lives in this single file.
-// Search for "TODO" to replace placeholder stats, venture details, certificates, and social links.
-
 export const portfolioData = {
+  seo: {
+    siteUrl: '[YOUR_DOMAIN]',
+    title: 'Pranav K Sunil | Founder & CEO, Zephora Mentor | Kollam, Kerala',
+    description:
+      'Pranav K Sunil, Founder & CEO of Zephora Mentor in Kollam, Kerala. Entrepreneur, marketing and leadership professional supporting students with career guidance and mentorship.',
+    keywords: [
+      'Pranav K Sunil',
+      'Founder & CEO of Zephora Mentor',
+      'Entrepreneur and marketing professional in Kollam, Kerala',
+      'Career guidance and student mentorship in Kerala',
+      'Youth empowerment and educational awareness sessions',
+      'Cybersecurity awareness session for students',
+      'Sathyameva Jayate awareness session',
+      'Samadarshan awareness session',
+      'Director of Sales & Marketing, Bian Trois Ventures',
+    ],
+    socialLinks: {
+      linkedin: '',
+      instagram: '',
+    },
+  },
+
   profile: {
     name: 'Pranav K Sunil',
     shortName: 'Pranav K Sunil',
-    headlineTop: 'Lead Better',
-    headlineBottom: 'Build Purpose',
     title: 'Founder & CEO | Entrepreneur | Marketing & Leadership Professional',
     location: 'Kollam, Kerala, India',
     availability: 'Open to collaborations',
     availabilityNote: 'Share a few details, and I will get back with a clear direction.',
     tagline:
-      'Building initiatives in entrepreneurship, education, leadership and youth empowerment as Founder & CEO of Zephora Mentor.',
-    bio: 'A young entrepreneur and marketing professional with a strong interest in business development, youth empowerment, education and social awareness. Founder & CEO of Zephora Mentor, supporting students with educational guidance, career awareness and mentorship. Experienced in leadership, sales and marketing, team coordination and strategic planning.',
-    photo: '/assets/aistudio/pranav_k_sunil_af0cbce7.png',
-    photoAlt: 'Pranav K Sunil speaking at a podium during a leadership and mentorship session',
+      'Pranav K Sunil, Founder & CEO of Zephora Mentor, building initiatives in entrepreneurship, education, leadership and youth empowerment.',
+    bio: 'Pranav K Sunil is an entrepreneur and marketing professional in Kollam, Kerala, with a strong focus on business development, youth empowerment, education and social awareness. As Founder & CEO of Zephora Mentor, he supports career guidance and student mentorship in Kerala while leading teams in sales, marketing and strategic planning.',
+    photo: '/pranav-k-sunil-profile.webp',
+    photoFallback: '/pranav-k-sunil-profile.jpg',
+    photoAlt: 'Pranav K Sunil, Founder & CEO, Zephora Mentor — speaking at a student awareness session',
     stats: [
       {
         value: '3+',
-        label: 'Years Leadership',
-        note: 'TODO: Verify years',
+        label: 'Years Active Leadership',
       },
       {
-        value: '25+',
-        label: 'Sessions Delivered',
-        note: 'TODO: Update count',
+        value: '5',
+        label: 'Leadership Roles',
       },
       {
-        value: '500+',
-        label: 'Students Guided',
-        note: 'TODO: Update count',
+        value: '4',
+        label: 'Speaking Initiatives',
       },
       {
-        value: '30+',
-        label: 'Team Members Led',
-        note: 'TODO: Update count',
+        value: '5',
+        label: 'Languages Spoken',
       },
     ],
     affiliations: [
@@ -57,6 +71,16 @@ export const portfolioData = {
         'Founded and leads Zephora Mentor to support students in educational and career development.',
         'Oversees strategy, business development and operations.',
         'Develops institutional relationships with parents, students and institutions.',
+      ],
+    },
+    {
+      role: 'Team Leader',
+      company: 'Koodu Foundation',
+      period: '2026 - Present',
+      points: [
+        'Led a team of 10+ volunteers on Project Healing Hearts, Koodu Foundations mental health awareness and outreach initiative.',
+        'Coordinated awareness sessions and interactive seminars with NSS units and colleges in Kollam, Kottarakkara, Pathanapuram and Thiruvananthapuram.',
+        'Supported outreach events such as the Mannam Memorial NSS College seminar (June 2024) and the UIT Pathanapuram seminar (July 2024).',
       ],
     },
     {
@@ -103,22 +127,22 @@ export const portfolioData = {
     {
       title: 'Sathyameva Jayate',
       description:
-        'Interactive youth and student sessions focused on truthfulness, civic responsibility and ethical values in everyday leadership.',
+        'Interactive Sathyameva Jayate awareness session for youth and students focused on truthfulness, civic responsibility and ethical values in everyday leadership.',
     },
     {
       title: 'Samadarshan',
       description:
-        'Awareness dialogues encouraging equality, inclusive thinking and mutual respect across diverse student communities.',
+        'Samadarshan awareness session and community dialogue encouraging equality, inclusive thinking and mutual respect across diverse student communities.',
     },
     {
       title: 'Cybersecurity Awareness',
       description:
-        'Practical workshops equipping students and young citizens with digital safety habits and safe internet practices.',
+        'Practical cybersecurity awareness session for students equipping young citizens with digital safety habits and safe internet practices.',
     },
     {
       title: 'Career Guidance',
       description:
-        'Structured orientation on career opportunities, educational pathways and informed career decision-making.',
+        'Structured orientation supporting career guidance and student mentorship in Kerala across educational pathways and informed career decision-making.',
     },
   ],
 
@@ -127,20 +151,20 @@ export const portfolioData = {
       title: 'Zephora Mentor',
       role: 'Founder & CEO',
       description:
-        'TODO: Replace with full venture summary — Student guidance, career awareness and structured mentorship platform connecting learners, parents and educational institutions.',
-      image: '', // TODO: Add venture image path (e.g. '/assets/ventures/zephora-mentor.jpg')
+        'Student guidance, career awareness and structured mentorship platform connecting learners, parents and educational institutions across academic and career pathways.',
+      image: '',
       tags: ['Education', 'Mentorship', 'Strategy'],
-      liveUrl: '', // TODO: Add Zephora Mentor website URL
+      liveUrl: '',
       category: 'EdTech & Mentorship',
     },
     {
       title: 'Bian Trois Ventures — Growth & Brand Initiatives',
       role: 'Director of Sales & Marketing',
       description:
-        'TODO: Replace with initiative details or add a second founded venture — Commercial growth, brand positioning and promotional strategy for emerging business operations.',
-      image: '', // TODO: Add venture image path
+        'Commercial growth, brand positioning and promotional strategy directed as Director of Sales & Marketing, Bian Trois Ventures, supporting sales execution and market outreach.',
+      image: '',
       tags: ['Sales Strategy', 'Brand Positioning', 'Marketing'],
-      liveUrl: '', // TODO: Add venture or company URL
+      liveUrl: '',
       category: 'Business & Marketing',
     },
   ],
@@ -182,7 +206,7 @@ export const portfolioData = {
 
   education: [
     {
-      degree: 'Bachelor of Business Administration (BBA)',
+      degree: 'Bachelor of Business Administration (BBA) - Logistics and Supply Management',
       institution: 'SEA College of Science, Commerce and Arts, Kollam',
       year: '2025 - Present',
     },
@@ -198,74 +222,19 @@ export const portfolioData = {
     },
   ],
 
-  // Add one object per certificate. Replace TODO entries with Pranav's real certificates.
-  // Note: Category filter bar automatically appears when there are more than 6 certificates.
-  certificates: [
-    {
-      title: 'Entrepreneurship & Venture Leadership (TODO)',
-      issuer: 'TODO: Issuing Organisation',
-      year: '2025',
-      category: 'Entrepreneurship',
-      image: '', // TODO: Add thumbnail path (e.g. '/assets/certificates/cert-1.jpg')
-      fileUrl: '', // TODO: Add full image or PDF URL
-    },
-    {
-      title: 'Strategic Sales & Marketing Foundations (TODO)',
-      issuer: 'TODO: Issuing Organisation',
-      year: '2025',
-      category: 'Marketing',
-      image: '',
-      fileUrl: '',
-    },
-    {
-      title: 'National Service Scheme (NSS) IT Coordination Recognition (TODO)',
-      issuer: 'NSS Unit No. 678',
-      year: '2025',
-      category: 'Leadership',
-      image: '',
-      fileUrl: '',
-    },
-    {
-      title: 'Youth Leadership & Union Administration Certificate (TODO)',
-      issuer: 'Akhila Kerala Balajanasakhyam',
-      year: '2024',
-      category: 'Leadership',
-      image: '',
-      fileUrl: '',
-    },
-    {
-      title: 'Cybersecurity & Digital Safety Facilitation (TODO)',
-      issuer: 'TODO: Issuing Organisation',
-      year: '2024',
-      category: 'Technology',
-      image: '',
-      fileUrl: '',
-    },
-    {
-      title: 'Career Mentorship & Student Guidance Workshop (TODO)',
-      issuer: 'TODO: Issuing Organisation',
-      year: '2024',
-      category: 'Mentorship',
-      image: '',
-      fileUrl: '',
-    },
-    {
-      title: 'Civic Ethics & Inclusive Community Awareness (TODO)',
-      issuer: 'TODO: Issuing Organisation',
-      year: '2023',
-      category: 'Social Impact',
-      image: '',
-      fileUrl: '',
-    },
+  languages: [
+    { name: 'English', proficiency: 90 },
+    { name: 'Malayalam', proficiency: 100 },
+    { name: 'Tamil', proficiency: 90 },
+    { name: 'Hindi', proficiency: 60 },
+    { name: 'Kannada', proficiency: 40 },
   ],
-
-  languages: ['English', 'Malayalam', 'Tamil', 'Hindi', 'Kannada'],
 
   contact: {
     cta: 'Open to entrepreneurial collaborations, speaking invitations, institutional partnerships and mentorship initiatives.',
     email: 'pranavksunilofficial@gmail.com',
     phone: '+91 9995200657',
-    linkedin: '', // TODO: Add LinkedIn profile URL (e.g. 'https://linkedin.com/in/...')
-    instagram: '', // TODO: Add Instagram profile URL (e.g. 'https://instagram.com/...')
+    linkedin: '',
+    instagram: '',
   },
 };

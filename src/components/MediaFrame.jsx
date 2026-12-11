@@ -20,7 +20,10 @@ export function MediaFrame({
         <img
           src={src}
           alt={alt}
+          width={800}
+          height={500}
           loading="lazy"
+          decoding="async"
           referrerPolicy="no-referrer"
           onError={() => setHasError(true)}
           className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
@@ -65,7 +68,7 @@ export function MediaFrame({
           <Icon className="h-4 w-4" aria-hidden="true" />
         </span>
         <span className="text-xs font-medium text-zinc-500 dark:text-zinc-400 tabular-nums">
-          {variant === 'certificate' ? 'Credential Preview · TODO' : 'Visual Asset · TODO'}
+          {variant === 'certificate' ? 'Credential' : 'Active Initiative'}
         </span>
       </div>
 

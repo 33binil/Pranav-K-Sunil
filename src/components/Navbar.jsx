@@ -7,7 +7,7 @@ const NAV_LINKS = [
   { label: 'Experience', href: '#experience' },
   { label: 'Speaking', href: '#speaking' },
   { label: 'Ventures', href: '#ventures' },
-  { label: 'Certificates', href: '#certificates' },
+  { label: 'Education', href: '#education' },
 ];
 
 export function Navbar({ name, theme, onToggleTheme }) {
@@ -49,7 +49,7 @@ export function Navbar({ name, theme, onToggleTheme }) {
         </a>
 
         <nav
-          aria-label="Primary Navigation"
+          aria-label="Main"
           className="hidden md:flex items-center gap-8 lg:gap-10 xl:gap-12 text-sm xl:text-[15px] font-medium text-zinc-600 dark:text-zinc-400"
         >
           {NAV_LINKS.map((link) => (
