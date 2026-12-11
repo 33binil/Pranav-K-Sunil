@@ -7,7 +7,7 @@ const NAV_LINKS = [
   { label: 'Experience', href: '#experience' },
   { label: 'Speaking', href: '#speaking' },
   { label: 'Ventures', href: '#ventures' },
-  { label: 'Education', href: '#education' },
+  { label: 'Certificates', href: '#certificates' },
 ];
 
 export function Navbar({ name, theme, onToggleTheme }) {

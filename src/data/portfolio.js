@@ -222,6 +222,45 @@ export const portfolioData = {
     },
   ],
 
+  certificates: [
+    {
+      title: 'NSS Unit No. 678 — IT Coordinator Service',
+      issuer: 'National Service Scheme (NSS)',
+      year: '2023 - 2025',
+      category: 'Community Service',
+      description:
+        'Recognised contribution as NSS IT Coordinator leading digital outreach, programme coordination and student-led community campaigns.',
+      image: '',
+    },
+    {
+      title: 'Project Healing Hearts — Outreach Team Leadership',
+      issuer: 'Koodu Foundation',
+      year: '2024 - 2026',
+      category: 'Mental Health & Outreach',
+      description:
+        'Volunteer team leadership for Project Healing Hearts seminars conducted across colleges and NSS units in Kollam and Thiruvananthapuram districts.',
+      image: '',
+    },
+    {
+      title: 'Balajanasakhyam Union Leadership',
+      issuer: 'Akhila Kerala Balajanasakhyam, Chathannoor Union',
+      year: '2023 - 2025',
+      category: 'Youth Governance',
+      description:
+        'Union Vice President stewardship supporting student participation, regional youth programmes and union-level administration.',
+      image: '',
+    },
+    {
+      title: 'Youth Empowerment & Awareness Facilitation',
+      issuer: 'Zephora Mentor & Educational Institutions',
+      year: '2024 - Present',
+      category: 'Speaking & Mentorship',
+      description:
+        'Facilitation of Sathyameva Jayate, Samadarshan, Cybersecurity Awareness and Career Guidance sessions for students across Kerala.',
+      image: '',
+    },
+  ],
+
   languages: [
     { name: 'English', proficiency: 90 },
     { name: 'Malayalam', proficiency: 100 },

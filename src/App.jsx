@@ -5,6 +5,7 @@ import { Navbar } from './components/Navbar';
 import { portfolioData } from './data/portfolio';
 import { useTheme } from './hooks/useTheme';
 import { AboutSection } from './sections/AboutSection';
+import { CertificatesSection } from './sections/CertificatesSection';
 import { ContactSection } from './sections/ContactSection';
 import { EducationSection } from './sections/EducationSection';
 import { ExperienceSection } from './sections/ExperienceSection';
@@ -42,6 +43,7 @@ export default function App() {
     ventures,
     skills,
     education,
+    certificates,
     languages,
     contact,
   } = portfolioData;
@@ -89,6 +91,7 @@ export default function App() {
             <VenturesSection ventures={ventures} />
             <SkillsSection skills={skills} />
             <EducationSection education={education} />
+            <CertificatesSection certificates={certificates} />
             <LanguagesSection languages={languages} />
             <ContactSection contact={contact} location={profile.location} />
           </main>
